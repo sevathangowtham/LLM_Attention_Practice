@@ -18,4 +18,13 @@ with help of surrounding word. an LLM understand the meaning of the context. lik
 
 ```The Attention Mechanism helps the model focus on the relevant words to interpret the intended meaning.```
 +
-
+## One head attention. 
+simple wahy to understand is : let's think of onw bnine can do like 
+```
+Q = x · Wq     (the question version)
+K = x · Wk     (the label version)
+V = x · Wv     (the content version)
+```
+```Query :```  WHAT I'M LOOKIG FOR  , 
+```Key :``` WHAT AM I HOLDING OR THE LABLE
+```Value :``` THEFINAL

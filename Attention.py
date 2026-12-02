@@ -74,4 +74,15 @@ def random_matrix(n_row , n_col,std = 0.3):
 
 #Think of one attention head as one person reading the sentence with a highlighter. 
 # For each word, they highlight the other words that seem most relevant. One person, 
-# one highlighting strategy. 
+# one highlighting strategy.
+def had_attention(x, wq , wk , wv, causal=True, scale_scores=True):
+    n = len(x)
+    d_head = len(wq[0])
+
+    #make the 3 card
+    Q = matmul(x,wq)
+    K = matmul(x, wk)
+    V = matmul(x,wv)
+    
+
+
