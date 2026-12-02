@@ -9,4 +9,12 @@ attention workflow and what job can be done as attention , how will it help and 
         6 mix the Values
         7 join the heads, x Wo ```
 
-```  the aboue one is all about the way to do the work not.
+```  
+the aboue one is all about the way to do the work. in the backend.
+## what is attention?
+the self aatention is a bring the mening of the word with help of surrounding word.
+with help of surrounding word. an LLM understand the meaning of the context. like how our brine understand the the sentence the same way it do too. 
+
+```The Attention Mechanism helps the model focus on the relevant words to interpret the intended meaning.```
++
+
