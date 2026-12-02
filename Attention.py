@@ -52,7 +52,7 @@ def matmul(A,B):
                 row.append(total)
             result.append(row)
         return result
-#soft ma
+#soft maX
 def softmax(score):
     m = max(score)
     exps = []
@@ -72,7 +72,6 @@ def random_matrix(n_row , n_col,std = 0.3):
         matrix.append(rows)
     return rows
 
-#step 2 why god you doing shit think's for me have ever give any happenes in my life i never say that you haven't give me but i feel that noting is going in my way god your not even givving anything fll one one your alweayes giving only off knowledge that i can't even talk with any one why are you doing like this i can understand that i steel lot of money in ,y child wood why you did't say to stop while everyone good at thire studies but what about me did say anything to study i hope your seeing me know without job no colllege and nothing really i don't know what you have planed for me however somithing is big problem is your reay to give me that is far sure i feel please god from my berth im 0 only in front of everyone i feel your seeing that too im getting bad thought every day and every single hours porn and so on what is this goe is it okay for you do you thing that if you do will your parens accept not just that you know am learning but do you thing that i know those all the stuff im really struggling please god give me good mind good disipline please im like this and brother is like that when i will be in the good thatought and so on please god can i see you every wehre im only half god in english in skill too while talking too and so many one thing that i want to say thak is the good helth now im wasting that because of my thought why are you giving tha kind of bad thaought please please please i lost most of them in my life incloud my friends so many of them swagata is one ofthe girl which i seen but she went and my team mete amd so many good i don't know what's your plan is but one thing i'm requesting one thing please worte somthing deciplen with my thought and some how i need to get a my first internship in microsoft as a AI engineer please or Data Scientist please good please one helop god plese i want my good life i don't want somthing bad one plese please 
-#Think of one attention head as one person reading the sentence with a highlighter. For each word, they highlight the other words that seem most relevant. One person, one highlighting strategy.
-
-
+#Think of one attention head as one person reading the sentence with a highlighter. 
+# For each word, they highlight the other words that seem most relevant. One person, 
+# one highlighting strategy.
