@@ -1,7 +1,8 @@
 attention workflow and what job can be done as attention , how will it help and what is is?
 
 ## step 1 workflow of attention.
-```     1 input cards X                  <- this file now
+```     
+        1 input cards X                  <- this file now
         2 make Query, Key, Value
         3 score every pair
         4 scale and mask
