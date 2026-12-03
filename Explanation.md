@@ -8,7 +8,8 @@ attention workflow and what job can be done as attention , how will it help and 
         4 scale and mask
         5 softmax -> shares
         6 mix the Values
-        7 join the heads, x Wo ```
+        7 join the heads, x Wo
+         ```
 
 ```  
 the aboue one is all about the way to do the work. in the backend.

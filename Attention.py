@@ -83,6 +83,49 @@ def had_attention(x, wq , wk , wv, causal=True, scale_scores=True):
     Q = matmul(x,wq)
     K = matmul(x, wk)
     V = matmul(x,wv)
+    weight = []
+    for i in range(n):
+        score = []
+        for j in range(n):
+            s = dot(Q[i], K[j])
+
+            if scale_scores:
+                s = s / math.sqrt(d_head)
+                if causal and i > j :
+                    s = -1e9
+                    score.append(s)
+        weight.append(softmax(score))
+    out = matmul(weight, V)
+    return out, weight
+
+def multy_head (X , heads, wo , causal = True):
+    n = len(X)
+    outputs = []
+    all_wight = []
+    for (wq,wk,wv) in heads:
+        out, weights = had_attention(X, wq, wk, wv, causal)
+        outputs.append(out)
+        all_wight.append(weights)
+        concat = []
+        for i in range(n);
+            row = []
+            for h in range(len(heads)):
+                concat.extend(outputs[h][j])
+            concat.append(row)
+        result = matmul(concat,wo)
+        return result, all_wight
+def shape(M):
+    return (len(M), len(M[0]))
+
+def show(M):
+    for row in M:
+        print("   ", [round(v, 3) for v in row])
+
+
+
+
+
     
+
 
 
