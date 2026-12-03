@@ -29,3 +29,29 @@ V = x · Wv     (the content version)
 ```Query :```  WHAT I'M LOOKIG FOR  , 
 ```Key :``` WHAT AM I HOLDING OR THE LABLE
 ```Value :``` THEFINAL
+
+the whole idea is how Attention is carring the the ening of one word and how internally working too
+
+input is ``` the river bank``` 
+
+## output 
+sentence A: ['river', 'bank'] -> card of 'bank' = [0.6, 0.4]
+sentence B: ['money', 'bank'] -> card of 'bank' = [0.6, 0.4]
+same card in both sentences? True
+shape in : (3, 8)
+shape out: (3, 8)    (must be the same)
+
+shares of head 0 (row = the word that looks, column = the word it looks at):
+    [1.0, 0.0, 0.0]
+    [0.466, 0.534, 0.0]
+    [0.361, 0.317, 0.322]
+
+CHECKS
+  shape out equals shape in            : PASS
+  every row of shares adds up to 1     : PASS
+  future words get a share of 0 (mask) : PASS
+  first word can only look at itself   : PASS
+
+simple attention is a special case (identity weights, no mask, no scaling):
+  shares for bank: [0.47, 0.53]  new card of bank: [0.318, 0.682]
+  (same as attention_simple.py: [0.47, 0.53] and [0.318, 0.682])
