@@ -35,6 +35,7 @@ the whole idea is how Attention is carring the the ening of one word and how int
 input is ``` the river bank``` 
 
 ## output 
+``` 
 sentence A: ['river', 'bank'] -> card of 'bank' = [0.6, 0.4]
 sentence B: ['money', 'bank'] -> card of 'bank' = [0.6, 0.4]
 same card in both sentences? True
@@ -55,3 +56,5 @@ CHECKS
 simple attention is a special case (identity weights, no mask, no scaling):
   shares for bank: [0.47, 0.53]  new card of bank: [0.318, 0.682]
   (same as attention_simple.py: [0.47, 0.53] and [0.318, 0.682])
+
+  ```
